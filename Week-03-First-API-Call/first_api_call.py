@@ -6,8 +6,8 @@ from openai import OpenAI
 # Step 1: Load API keys from .env
 load_dotenv()
 
-# Step 2: Choose your provider
-PROVIDER = "gemini"  # Change to "gemini" to test Gemini
+# Step 2: Choose  provider
+PROVIDER = "gimini"  # Change to "gemini" to test Gemini
 
 # Step 3: Provider configuration
 
@@ -39,7 +39,7 @@ client = OpenAI(
     base_url=base_url
 )
 
-# Step 5: Define your prompts
+# Step 5: Define  prompts
 system_prompt = (
     "You are a helpful academic advisor. "
     "Explain academic concepts in simple English."
