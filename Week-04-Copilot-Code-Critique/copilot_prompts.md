@@ -30,3 +30,30 @@ Test the normal cases and edge cases described in `specification.md`, including:
 Do not modify `gpa_calculator.py`.
 
 Use fictional data only and explain what each test checks.
+
+
+# Prompt 3 — Fix Floating-Point Overflow 
+
+Review `gpa_calculator.py`.
+
+All 13 existing unit tests passed, but I found an additional bug:
+
+```python
+calculate_gpa([("A", 1e308), ("B", 1e308)])
+```
+
+Expected result: `3.50`
+
+Actual result: `nan`
+
+This happens because floating-point overflow occurs during the GPA calculation.
+
+Please:
+
+1. Explain the root cause.
+2. Fix the issue without changing the existing GPA rules or credit-hour eligibility rules.
+3. Add a regression test that reproduces this exact problem.
+4. Ensure the original 13 tests still pass.
+5. Keep the implementation simple and readable.
+
+Modify only `gpa_calculator.py` and `test_gpa_calculator.py`.

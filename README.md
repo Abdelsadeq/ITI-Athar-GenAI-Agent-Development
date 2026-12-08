@@ -23,6 +23,7 @@ Each assignment is organized in a separate folder to keep projects independent, 
 | 01 | [Working with a Public REST API Using Python](Week-01-REST-API/) | Building a Python application using a public weather API, JSON parsing, custom classes, and secure environment variables. |
 | 02 | [Generative AI in Your Department](Week-02-GenAI-Academic-Advising/) | Exploring an AI-powered academic advising assistant for course registration, GPA monitoring, and graduation planning, including risks and data privacy. |
 | 03 | [Your First API Call](Week-03-First-API-Call/) | Connecting to OpenAI and Gemini APIs, generating responses, tracking token usage, calculating estimated costs, and comparing models. |
+| 04 | [Build It with Copilot, Then Critique It](Week-04-Copilot-Code-Critique/) | Developing a Python GPA and credit-hour eligibility calculator using GitHub Copilot, reviewing generated code, identifying and fixing a numerical bug, and verifying the changes through unit tests. |
 
 *This table will be updated as new assignments are completed.*
 
@@ -40,26 +41,38 @@ ITI-Athar-GenAI-Agent-Development/
 ├── Week-02-GenAI-Academic-Advising/
 │   └── Academic Advising Use-Case Brief
 │
-└── Week-03-First-API-Call/
-    ├── first_api_call.py
-    ├── requirements.txt
-    ├── README.md
-    └── outputs/
-        ├── openai_output.txt
-        └── gemini_output.txt
+├── Week-03-First-API-Call/
+│   ├── first_api_call.py
+│   ├── requirements.txt
+│   ├── README.md
+│   └── outputs/
+│       ├── openai_output.txt
+│       └── gemini_output.txt
+│
+└── Week-04-Copilot-Code-Critique/
+    ├── gpa_calculator.py
+    ├── gpa_calculator_original.py
+    ├── test_gpa_calculator.py
+    ├── specification.md
+    ├── copilot_prompts.md
+    └── critique.md
 ```
 
 ## Skills and Technologies
 
 The assignments provide practical experience in:
 
-- Python programming and REST API integration.
-- JSON data processing and object-oriented programming.
-- Generative AI applications in education.
-- Prompt engineering and language model APIs.
+- Python programming, REST API integration, and JSON data processing.
+- Object-oriented programming and reusable Python modules.
+- Generative AI applications in education and academic advising.
+- Prompt engineering and working with language model APIs.
 - Token usage monitoring and API cost estimation.
+- AI-assisted software development using GitHub Copilot.
+- Code review, debugging, and identifying limitations in AI-generated code.
+- Unit testing with Python's `unittest` framework.
+- Input validation, edge-case testing, and regression testing.
 - Secure API key management using environment variables.
-- Git and GitHub for project organization and version control.
+- Git and GitHub for version control and project organization.
 
 ## Assignment Documentation
 
@@ -68,10 +81,12 @@ Depending on the requirements, each assignment folder may contain:
 - Python source code and project files.
 - A dedicated README with setup instructions.
 - Required dependencies and configuration examples.
-- Reports or PDF submissions.
+- Reports, specifications, or PDF submissions.
+- AI prompts and code critique reports.
+- Unit tests and validation results.
 - Sample outputs and execution screenshots.
 
-**Security:** API keys, `.env` files, and virtual environments are excluded from version control. No sensitive credentials should be uploaded to GitHub.
+**Security:** API keys, `.env` files, and virtual environments are excluded from version control. No sensitive credentials or real student data should be uploaded to GitHub.
 
 ## Author
 
