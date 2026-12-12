@@ -23,7 +23,8 @@ Each assignment is organized in a separate folder to keep projects independent, 
 | 01 | [Working with a Public REST API Using Python](Week-01-REST-API/) | Building a Python application using a public weather API, JSON parsing, custom classes, and secure environment variables. |
 | 02 | [Generative AI in Your Department](Week-02-GenAI-Academic-Advising/) | Exploring an AI-powered academic advising assistant for course registration, GPA monitoring, and graduation planning, including risks and data privacy. |
 | 03 | [Your First API Call](Week-03-First-API-Call/) | Connecting to OpenAI and Gemini APIs, generating responses, tracking token usage, calculating estimated costs, and comparing models. |
-| 04 | [Build It with Copilot, Then Critique It](Week-04-Copilot-Code-Critique/) | Developing a Python GPA and credit-hour eligibility calculator using GitHub Copilot, reviewing generated code, identifying and fixing a numerical bug, and verifying the changes through unit tests. |
+| 04 | [Build It with Copilot, Then Critique It](Week-04-Copilot-Code-Critique/) | Developing a Python GPA and credit-hour eligibility calculator using GitHub Copilot, reviewing generated code, fixing a numerical bug, and verifying the changes through unit tests. |
+| 05 | [Design a RAG and Multi-Agent Solution](Week-05-RAG-Multi-Agent-Design/) | Designing a RAG assistant for course-policy questions and a two-agent workflow for generating and reviewing Python exam questions, including model selection, risks, and cost analysis. |
 
 *This table will be updated as new assignments are completed.*
 
@@ -49,13 +50,16 @@ ITI-Athar-GenAI-Agent-Development/
 │       ├── openai_output.txt
 │       └── gemini_output.txt
 │
-└── Week-04-Copilot-Code-Critique/
-    ├── gpa_calculator.py
-    ├── gpa_calculator_original.py
-    ├── test_gpa_calculator.py
-    ├── specification.md
-    ├── copilot_prompts.md
-    └── critique.md
+├── Week-04-Copilot-Code-Critique/
+│   ├── gpa_calculator.py
+│   ├── gpa_calculator_original.py
+│   ├── test_gpa_calculator.py
+│   ├── specification.md
+│   ├── copilot_prompts.md
+│   └── critique.md
+│
+└── Week-05-RAG-Multi-Agent-Design/
+    └── Week-05-RAG-Multi-Agent-Design-Abdelsadeq-Khamis-Abdelsadeq.pdf
 ```
 
 ## Skills and Technologies
@@ -68,10 +72,14 @@ The assignments provide practical experience in:
 - Prompt engineering and working with language model APIs.
 - Token usage monitoring and API cost estimation.
 - AI-assisted software development using GitHub Copilot.
-- Code review, debugging, and identifying limitations in AI-generated code.
+- Code review, debugging, and testing AI-generated code.
 - Unit testing with Python's `unittest` framework.
 - Input validation, edge-case testing, and regression testing.
-- Secure API key management using environment variables.
+- Retrieval-Augmented Generation (RAG) architecture and vector databases.
+- Document chunking, embeddings, semantic retrieval, and source-grounded answers.
+- Multi-agent workflows, agent roles, and review loops.
+- AI model selection, cost analysis, and risk assessment.
+- Secure API key management and data privacy.
 - Git and GitHub for version control and project organization.
 
 ## Assignment Documentation
@@ -84,13 +92,14 @@ Depending on the requirements, each assignment folder may contain:
 - Reports, specifications, or PDF submissions.
 - AI prompts and code critique reports.
 - Unit tests and validation results.
+- System architecture and conceptual workflow designs.
 - Sample outputs and execution screenshots.
 
 **Security:** API keys, `.env` files, and virtual environments are excluded from version control. No sensitive credentials or real student data should be uploaded to GitHub.
 
 ## Author
 
-**Abdelsadeq**
+**Abdelsadeq Khamis Abdelsadeq**
 
 GitHub: [@Abdelsadeq](https://github.com/Abdelsadeq)
 
