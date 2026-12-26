@@ -1,0 +1,93 @@
+{
+  "full_name": "Abdelsadeq Khamis Abdelsadeq El-Fergany",
+  "public_name": "Abdelsadeq El-Fergany",
+  "professional_title": "AI Researcher, Machine Learning Engineer, and Assistant Lecturer",
+  "short_bio": "Abdelsadeq El-Fergany is an AI researcher and Assistant Lecturer at the Faculty of Computers and Artificial Intelligence, Beni-Suef University, Egypt. He is a visiting researcher at the University of Vigo, Spain. His research focuses on swarm intelligence, recommendation systems, deep learning, and cyber community modeling.",
+  "affiliations": [
+    {
+      "role": "Assistant Lecturer",
+      "institution": "Faculty of Computers and Artificial Intelligence, Beni-Suef University",
+      "country": "Egypt"
+    },
+    {
+      "role": "Visiting Researcher",
+      "institution": "University of Vigo",
+      "country": "Spain"
+    }
+  ],
+  "education": [
+    {
+      "degree": "M.Sc. in Computer Science",
+      "institution": "Beni-Suef University",
+      "date": "January 2026",
+      "thesis": "A Cyber Community Social Platform"
+    },
+    {
+      "degree": "B.Sc. in Computer Science",
+      "institution": "Beni-Suef University",
+      "date": "September 2019"
+    }
+  ],
+  "research_interests": [
+    "Swarm Intelligence",
+    "Recommendation Systems",
+    "Graph Neural Networks",
+    "Natural Language Processing",
+    "Large Language Models",
+    "Computer Vision",
+    "Deep Learning",
+    "Cyber Community Analysis",
+    "Generative AI"
+  ],
+  "teaching": [
+    "Computer Vision",
+    "Natural Language Processing",
+    "Speech Processing",
+    "Machine Learning",
+    "Deep Learning Architectures",
+    "Large Language Models"
+  ],
+  "selected_publications": [
+    {
+      "title": "CyberSwarm: A Novel Swarm Intelligence Algorithm Inspired by Cyber Community Dynamics",
+      "venue": "Artificial Intelligence Review",
+      "year": 2025,
+      "status": "Published",
+      "doi": "10.1007/s10462-025-11406-4"
+    },
+    {
+      "title": "Tracking How a Change in a Telecom Service Affects its Customers using Sentiment Analysis and Personality Insight",
+      "venue": "IJSSMET",
+      "year": 2020,
+      "status": "Published"
+    },
+    {
+      "title": "Identification of Telecom Volatile Customers using A Particle Swarm Optimized K-Means Clustering on their Personality Traits Analysis",
+      "venue": "IJSSMET",
+      "year": 2020,
+      "status": "Published"
+    }
+  ],
+  "selected_projects": [
+    "CyberSwarm Algorithm",
+    "RAG-based Arabic Medical QA System",
+    "Multi-Filter CNN Architecture",
+    "Image Captioning Pipeline",
+    "Content-Driven Community Identification",
+    "Telecom Customer Loyalty AI Platform"
+  ],
+  "technical_skills": [
+    "Python",
+    "SQL",
+    "C++",
+    "C#",
+    "PyTorch",
+    "TensorFlow",
+    "Scikit-learn",
+    "Hugging Face",
+    "FAISS",
+    "GitHub"
+  ],
+  "website": "https://abdelsadeq-elfergany.netlify.app/",
+  "source_note": "Public-facing professional information summarized from the personal website; exclude private contact details and credentials."
+}
