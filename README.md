@@ -18,15 +18,16 @@ The track focuses on understanding Generative AI technologies, working with APIs
 
 Each assignment is organized in a separate folder to keep projects independent, easy to review, and simple to maintain.
 
-| Week | Assignment | Description |
-|---|---|---|
-| 01 | [Working with a Public REST API Using Python](Week-01-REST-API/) | Building a Python application using a public weather API, JSON parsing, custom classes, and secure environment variables. |
-| 02 | [Generative AI in Your Department](Week-02-GenAI-Academic-Advising/) | Exploring an AI-powered academic advising assistant for course registration, GPA monitoring, and graduation planning, including risks and data privacy. |
-| 03 | [Your First API Call](Week-03-First-API-Call/) | Connecting to OpenAI and Gemini APIs, generating responses, tracking token usage, calculating estimated costs, and comparing models. |
-| 04 | [Build It with Copilot, Then Critique It](Week-04-Copilot-Code-Critique/) | Developing a Python GPA and credit-hour eligibility calculator using GitHub Copilot, reviewing generated code, fixing a numerical bug, and verifying the changes through unit tests. |
-| 05 | [Design a RAG and Multi-Agent Solution](Week-05-RAG-Multi-Agent-Design/) | Designing a RAG assistant for course-policy questions and a two-agent workflow for generating and reviewing Python exam questions, including model selection, risks, and cost analysis. |
+| Week | Assignment | Description | Status |
+|---|---|---|---|
+| 01 | [Working with a Public REST API Using Python](Week-01-REST-API/) | Building a Python application using a public weather API, JSON parsing, custom classes, and secure environment variables. | Completed |
+| 02 | [Generative AI in Your Department](Week-02-GenAI-Academic-Advising/) | Designing an AI-powered academic advising assistant for course registration, GPA monitoring, and graduation planning. | Completed |
+| 03 | [Your First API Call](Week-03-First-API-Call/) | Connecting to OpenAI and Gemini APIs, tracking token usage, estimating costs, and comparing responses. | Completed |
+| 04 | [Build It with Copilot, Then Critique It](Week-04-Copilot-Code-Critique/) | Developing a GPA calculator with GitHub Copilot, identifying a numerical bug, fixing it, and verifying the solution through unit tests. | Completed |
+| 05 | [Design a RAG and Multi-Agent Solution](Week-05-RAG-Multi-Agent-Design/) | Designing a RAG assistant for course policies and a Writer–Reviewer multi-agent workflow for exam questions. | Completed |
+| 07 | [Build a Digital Twin](Week-07-Digital-Twin-Agent/) | Building a personal AI agent using Python, OpenAI Function Calling, custom tools, and a Gradio interface. | In Progress |
 
-*This table will be updated as new assignments are completed.*
+*The table will be updated as new assignments are completed.*
 
 ## Repository Structure
 
@@ -58,8 +59,17 @@ ITI-Athar-GenAI-Agent-Development/
 │   ├── copilot_prompts.md
 │   └── critique.md
 │
-└── Week-05-RAG-Multi-Agent-Design/
-    └── Week-05-RAG-Multi-Agent-Design-Abdelsadeq-Khamis-Abdelsadeq.pdf
+├── Week-05-RAG-Multi-Agent-Design/
+│   └── Week-05-RAG-Multi-Agent-Design-Abdelsadeq-Khamis-Abdelsadeq.pdf
+│
+└── Week-07-Digital-Twin-Agent/
+    ├── app.py
+    ├── agent.py
+    ├── tools.py
+    ├── profile.json
+    ├── requirements.txt
+    ├── README.md
+    └── .gitignore
 ```
 
 ## Skills and Technologies
@@ -71,14 +81,15 @@ The assignments provide practical experience in:
 - Generative AI applications in education and academic advising.
 - Prompt engineering and working with language model APIs.
 - Token usage monitoring and API cost estimation.
-- AI-assisted software development using GitHub Copilot.
-- Code review, debugging, and testing AI-generated code.
-- Unit testing with Python's `unittest` framework.
-- Input validation, edge-case testing, and regression testing.
-- Retrieval-Augmented Generation (RAG) architecture and vector databases.
-- Document chunking, embeddings, semantic retrieval, and source-grounded answers.
+- AI-assisted development using GitHub Copilot.
+- Code review, debugging, unit testing, and regression testing.
+- Retrieval-Augmented Generation (RAG), embeddings, and vector databases.
 - Multi-agent workflows, agent roles, and review loops.
 - AI model selection, cost analysis, and risk assessment.
+- AI agent development using Python and OpenAI Function Calling.
+- Custom tool development, JSON schemas, argument validation, and tool allowlists.
+- Agent iteration limits and safe tool execution.
+- Building interactive AI applications using Gradio.
 - Secure API key management and data privacy.
 - Git and GitHub for version control and project organization.
 
@@ -96,6 +107,25 @@ Depending on the requirements, each assignment folder may contain:
 - Sample outputs and execution screenshots.
 
 **Security:** API keys, `.env` files, and virtual environments are excluded from version control. No sensitive credentials or real student data should be uploaded to GitHub.
+
+## Current Project — Week 07 Digital Twin
+
+The Digital Twin is a Gradio chatbot that answers questions using a public professional profile.
+
+**Implemented:**
+- Public professional profile stored in JSON.
+- Two custom tools: profile lookup and notification request.
+- Hand-written tool schemas and argument validation.
+- Custom Python agent loop without an agent framework.
+- Tool allowlist and fixed iteration limit.
+- Local Gradio interface.
+- Successful tests for known facts, missing facts, and simulated notifications.
+
+**Remaining:**
+- Measure and document response time.
+- Demonstrate one approved real push notification privately.
+- Attempt deployment to Hugging Face Spaces.
+- Add the public demo URL if deployment succeeds.
 
 ## Author
 
